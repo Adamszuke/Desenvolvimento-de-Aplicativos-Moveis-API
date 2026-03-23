@@ -1,32 +1,32 @@
-// Banco de dados "fake" em memória
-
-let produtos = [
+{
+    "produtos": [
     {
-        id: 1,
-        nome: "Notebook Dell",
-        preco: 3500,
-        categoria: "Informática",
-        estoque: 15
+        "id": 1,
+        "nome": "Notebook Dell",
+        "preco": 3500,
+        "categoria": "Informática",
+        "estoque": 15
     },
     {
-        id: 2,
-        nome: "Mouse Logitech",
-        preco: 150,
-        categoria: "Informática",
-        estoque: 50
+        "id": 2,
+        "nome": "Mouse Logitech",
+        "preco": 150,
+        "categoria": "Informática",
+        "estoque": 50
     },
     {
-        id: 3,
-        nome: "Livro JavaScript",
-        preco: 89,
-        categoria: "Livros",
-        estoque: 30
+        "id": 3,
+        "nome": "Livro JavaScript",
+        "preco": 89,
+        "categoria": "Livros",
+        "estoque": 30
     },
     {
-        id: 4,
-        nome: "Teclado Mecânico",
-        preco: 450,
-        categoria: "Informática",
-        estoque: 20
+        "id": 4,
+        "nome": "Teclado Mecânico",
+        "preco": 450,
+        "categoria": "Informática",
+        "estoque": 20
     }
-];
+]
+}
